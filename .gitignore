@@ -1,0 +1,28 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# IDE
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+*.iml
+
+# Build
+build/
+dist/
+
+# Logs
+*.log
+
+# Environment
+.env
+application-local.properties
